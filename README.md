@@ -13,7 +13,12 @@ This is the simpler of two versions. [The Llama 3 version](https://github.com/sa
 
 ## Tech stack
 
-Python, OpenAI Chat Completions (GPT-3.5 Turbo), requests, BeautifulSoup, MySQL (`mysql-connector-python`).
+| Part | Tool |
+|---|---|
+| Language | Python 3 |
+| Answers | OpenAI Chat Completions, GPT-3.5 Turbo (pre-1.0 SDK) |
+| Scraping | requests, BeautifulSoup |
+| Storage | MySQL (`mysql-connector-python`) |
 
 ## Run it
 
