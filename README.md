@@ -24,7 +24,7 @@ Python, OpenAI Chat Completions (GPT-3.5 Turbo), requests, BeautifulSoup, MySQL 
    ```
 
 2. Create `questions_table` with at least the columns `urls`, `questions`, `product_type` and `answers`, and load your questions with `answers` left empty.
-3. In `Final Code for github.py`, fill in the five MySQL settings and the OpenAI API key. `MYSQL_PORT` is blank in the committed file, so Python will not start until you set it (for example `3306`).
+3. In `Final Code for github.py`, fill in the five MySQL settings and the OpenAI API key. `MYSQL_PORT` defaults to `3306`.
 4. Run `python "Final Code for github.py"`.
 
 ## Results and limits
