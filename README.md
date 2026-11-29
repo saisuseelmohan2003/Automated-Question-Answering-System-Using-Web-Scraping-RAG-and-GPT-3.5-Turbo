@@ -6,7 +6,7 @@ This is the simpler of two versions. [The Llama 3 version](https://github.com/sa
 
 ## How it works
 
-1. **Read.** Select every row of `questions_table` whose `answers` column is empty (columns used: `urls`, `questions`, `product_type`, `answers`).
+1. **Read.** Select every row of `questions_table` whose `answers` column is NULL (columns used: `urls`, `questions`, `product_type`, `answers`).
 2. **Retrieve.** Scrape the row's product page with requests and BeautifulSoup: title, features, key features, description, product information and specifications.
 3. **Answer.** Send the scraped context and the question to GPT-3.5 Turbo (up to 150 tokens), with a system instruction to answer only relevant questions. Off-topic questions get "I can't answer".
 4. **Write.** Update the row's `answers` column and commit. Rows whose scrape or answer fails are skipped and stay unanswered for the next run.
@@ -23,7 +23,7 @@ Python, OpenAI Chat Completions (GPT-3.5 Turbo), requests, BeautifulSoup, MySQL 
    pip install "openai<1.0" requests beautifulsoup4 mysql-connector-python
    ```
 
-2. Create `questions_table` with at least the columns `urls`, `questions`, `product_type` and `answers`, and load your questions with `answers` left empty.
+2. Create `questions_table` with at least the columns `urls`, `questions`, `product_type` and `answers`, and load your questions with `answers` left NULL (rows holding an empty string are skipped, because the script selects `answers IS NULL`).
 3. In `Final Code for github.py`, fill in the five MySQL settings and the OpenAI API key. `MYSQL_PORT` defaults to `3306`.
 4. Run `python "Final Code for github.py"`.
 
