@@ -13,7 +13,7 @@ MYSQL_HOST = ''
 MYSQL_USER = ''
 MYSQL_PASSWORD = ''
 MYSQL_DB = ''
-MYSQL_PORT = 
+MYSQL_PORT = 3306  # default MySQL port; change it if yours differs
 
 # OpenAI API key
 openai.api_key = ""
