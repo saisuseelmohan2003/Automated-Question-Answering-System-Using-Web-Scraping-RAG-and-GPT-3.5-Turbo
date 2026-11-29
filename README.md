@@ -27,8 +27,9 @@ Python, OpenAI Chat Completions (GPT-3.5 Turbo), requests, BeautifulSoup, MySQL 
 3. In `Final Code for github.py`, fill in the five MySQL settings and the OpenAI API key. `MYSQL_PORT` is blank in the committed file, so Python will not start until you set it (for example `3306`).
 4. Run `python "Final Code for github.py"`.
 
-## Limits
+## Results and limits
 
+- Status: the first version; the Llama 3 build adds screening and runs the model locally.
 - Retrieval is the live product page, not a vector index.
 - The scraper's selectors match JioMart product-page markup as of 2024.
 - It relies on the legacy OpenAI SDK; moving to the v1 client means replacing `openai.ChatCompletion.create` with `client.chat.completions.create`.
